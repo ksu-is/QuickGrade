@@ -10,10 +10,11 @@
 
 # Tasks Completed in Sprint 2
 
-[] Implement grade input functionality
+- [x] Implement grade input functionality
 
-[] Calculate course average 
+- [x] Calculate course average 
 
-[] Display current letter grade
+- [x] Display current letter grade
 
-[] Add input validation
+- [x] Add input validation
+- [x] Add GPA calculator
