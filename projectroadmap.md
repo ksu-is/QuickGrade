@@ -1,14 +1,14 @@
-Project RoadMap: Quickgrade
+# Project RoadMap: Quickgrade
 
-Tasks Completed in Sprint 1
+# Tasks Completed in Sprint 1
 
-  [x] Create Github repository
+ - [x] Create Github repository
  
-  [x] Desing application requirements
+  - [x] Desing application requirements
   
-  [x] Create basic user interface
+  - [x] Create basic user interface
 
-Tasks Completed in Sprint 2
+# Tasks Completed in Sprint 2
 
 [] Implement grade input functionality
 
